@@ -1,0 +1,1020 @@
+{
+  "summary": "Este arquivo JSON consolida o mapeamento da categoria 'Chassis' do Loadout com foco nos quatro tipos de arma jogáveis efetivamente encontrados como chassis: Rifle, Pulse, Beam e Launcher.",
+  "output_language": "pt-BR",
+  "global_equipment_criteria": "Peças consideradas 'globalmente aceitas por todos' foram definidas como a interseção dos itens listados nas páginas dos quatro chassis jogáveis: Rifle, Pulse, Beam e Launcher.",
+  "table_markdown": "| Tipo de arma | Equipamentos específicos mapeados | Equipamentos totais listados na página do chassis | Equipamentos globais compartilhados |\n|---|---:|---:|---:|\n| Rifle | 13 | 34 | 21 |\n| Pulso (Pulse) | 20 | 41 | 21 |\n| Feixe (Beam) | 10 | 31 | 21 |\n| Lançador (Launcher) | 33 | 54 | 21 |\n| Global | 21 | — | 21 |",
+  "global_equipment": [
+    {
+      "name": "Coronha padrão (Standard Stock)",
+      "slot": "Coronha",
+      "description": "Coronha robusta padrão que oferece um bom equilíbrio entre poder de fogo e controle de recuo, funcionando bem na maioria das situações.",
+      "stats": {
+        "status": "não especificado"
+      }
+    },
+    {
+      "name": "Amortecimento (Dampening)",
+      "slot": "Coronha",
+      "description": "Coronha que troca parte do poder de fogo por melhor estabilidade e maior redução de recuo.",
+      "stats": {
+        "status": "não especificado"
+      }
+    },
+    {
+      "name": "Alumínio (Aluminum)",
+      "slot": "Coronha",
+      "description": "Coronha leve que melhora a precisão em movimento, mas oferece amortecimento de recuo inferior.",
+      "stats": {
+        "status": "não especificado"
+      }
+    },
+    {
+      "name": "Absorção de choque (Shock-Absorbing)",
+      "slot": "Coronha",
+      "description": "Coronha que melhora a estabilidade ao custo de menor poder de parada e menor cadência de tiro.",
+      "stats": {
+        "status": "não especificado"
+      }
+    },
+    {
+      "name": "Compacta (Compact)",
+      "slot": "Coronha",
+      "description": "Coronha compacta que melhora a precisão de tiro sem mirar, mas piora a precisão ao mirar.",
+      "stats": {
+        "status": "não especificado"
+      }
+    },
+    {
+      "name": "Mira de ferro (Iron Sights)",
+      "slot": "Mira",
+      "description": "Mira padrão. Ao mirar, ela apenas aproxima a câmera; não oferece ampliação óptica real.",
+      "stats": {
+        "zoom": "nenhum"
+      }
+    },
+    {
+      "name": "Mira de reconhecimento (Recon Scope)",
+      "slot": "Mira",
+      "description": "Mira leve com zoom e aquisição de mira rápida.",
+      "stats": {
+        "zoom": "1,5x"
+      }
+    },
+    {
+      "name": "Zoom óptico (Optical Zoom)",
+      "slot": "Mira",
+      "description": "Mira desbloqueada após a Recon Scope; fornece ampliação mais forte para visadas de maior alcance.",
+      "stats": {
+        "zoom": "3x"
+      }
+    },
+    {
+      "name": "Bio-Scanner",
+      "slot": "Mira",
+      "description": "Mira/visor médico que exibe barras de vida para aliados e inimigos e aplica uma tonalidade esverdeada à tela.",
+      "stats": {
+        "custo_na_arvore_tecnologica_blutes": 2240,
+        "estatisticas_equivalentes_a": "Mira de ferro (Iron Sights)"
+      }
+    },
+    {
+      "name": "Mira de longo alcance (Long-Range Scope)",
+      "slot": "Mira",
+      "description": "Mira grande otimizada para tiros precisos a longa distância.",
+      "stats": {
+        "zoom": "5x"
+      }
+    },
+    {
+      "name": "Raio X (X-Ray)",
+      "slot": "Mira",
+      "description": "Mira sensorial que permite ver os esqueletos de outros jogadores através das paredes.",
+      "stats": {
+        "status": "não especificado"
+      }
+    },
+    {
+      "name": "Totalmente automático (Full Auto)",
+      "slot": "Gatilho",
+      "description": "Gatilho automático para fogo contínuo. A página própria o descreve como um fluxo estável, mais lento que Spooling, mas mais rápido que a maioria dos outros gatilhos, ao custo de dano por tiro.",
+      "stats": {
+        "status": "não especificado"
+      }
+    },
+    {
+      "name": "Semiautomático (Semi-Auto)",
+      "slot": "Gatilho",
+      "description": "Gatilho de disparo único; cada acionamento dispara um único tiro.",
+      "stats": {
+        "status": "não especificado"
+      }
+    },
+    {
+      "name": "Rajada de 2 disparos (2-Round Burst)",
+      "slot": "Gatilho",
+      "description": "Gatilho que dispara 2 tiros em rápida sucessão a cada acionamento.",
+      "stats": {
+        "status": "não especificado"
+      }
+    },
+    {
+      "name": "Rajada de 3 disparos (3-Round Burst)",
+      "slot": "Gatilho",
+      "description": "Gatilho que funciona de forma semelhante ao semiautomático, mas libera 3 projéteis em rápida sucessão.",
+      "stats": {
+        "status": "não especificado"
+      }
+    },
+    {
+      "name": "Aceleração rotativa (Spooling)",
+      "slot": "Gatilho",
+      "description": "Gatilho que acelera o mecanismo enquanto é mantido pressionado e depois dispara em cadência extremamente alta.",
+      "stats": {
+        "status": "não especificado"
+      }
+    },
+    {
+      "name": "Projétil sólido (Slug)",
+      "slot": "Payload",
+      "description": "Payload padrão. Causa o maior dano imediato dentre os payloads ofensivos e não possui efeito especial.",
+      "stats": {
+        "perfil_de_dano": "todo o dano é instantâneo"
+      }
+    },
+    {
+      "name": "Tesla",
+      "slot": "Payload",
+      "description": "Payload elétrico cujos projéteis saltam para inimigos próximos e causam dano bônus a equipamentos elétricos.",
+      "stats": {
+        "dano_medio_vs_slug": "-15%",
+        "modificador_de_dano_contra_escudos_torreta_escudos_dobraveis": "2x"
+      }
+    },
+    {
+      "name": "Cura (Health)",
+      "slot": "Payload",
+      "description": "Payload de cura que restaura aliados em vez de causar dano a inimigos e pode ultrapassar 100 pontos de vida com overheal.",
+      "stats": {
+        "valor_de_cura": 5.62,
+        "limite_de_overheal_em_pontos_de_vida": 150,
+        "cura_ao_longo_do_tempo_estimada_por_segundo": 22,
+        "retorno_de_cura_por_kickback_pct": 35,
+        "autocura_estimada_como_pct_da_cura_listada": 15
+      }
+    },
+    {
+      "name": "Pyro",
+      "slot": "Payload",
+      "description": "Payload de fogo que aplica dano ao longo do tempo ao incendiar inimigos; possui ligeiramente mais dano total do que Slug, mas menos dano imediato.",
+      "stats": {
+        "dano_imediato_pct": 25,
+        "dano_ao_longo_do_tempo_pct": 75,
+        "dano_de_queimadura_por_segundo": "6-7",
+        "dano_extra_recebido_por_alvo_em_chamas_pct": 10,
+        "rolagem_reduz_duracao_da_queimadura_segundos_por_rolagem": "1-1.3"
+      }
+    },
+    {
+      "name": "The Juice",
+      "slot": "Payload",
+      "description": "Payload de suporte que fortalece temporariamente aliados com bônus de velocidade de movimento, altura de salto, velocidade de recarga e dano.",
+      "stats": {
+        "bonus_de_dano_pct": 20,
+        "bonus_de_velocidade_de_recarga_pct": 20,
+        "velocidade_de_movimento": "mais rápida",
+        "altura_de_salto": "melhorada"
+      }
+    }
+  ],
+  "weapon_types": [
+    {
+      "name": "Rifle",
+      "description": "Rifles são um tipo de chassis em Loadout. O dano por tiro de um rifle é o mais baixo entre todos os chassis.",
+      "stats": {
+        "dano": 7.23,
+        "alcance": 125.0,
+        "cadencia_de_tiro": 11.76,
+        "tempo_de_recarga": "1.60 s",
+        "tamanho_do_carregador": 50,
+        "precisao_de_quadril": "36,83%",
+        "precisao_mirando": "80,78%",
+        "estabilidade": 42.26
+      },
+      "specific_equipment": [
+        {
+          "name": "Assalto (Assault)",
+          "slot": "Cano",
+          "description": "Cano padrão de cadência média, mais eficaz em alcance intermediário.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Assalto leve (Light Assault)",
+          "slot": "Cano",
+          "description": "Cano leve que oferece alta cadência de tiro em alcances curtos a médios.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Sniper",
+          "slot": "Cano",
+          "description": "Cano longo e pesado que oferece alto dano por tiro, mas com baixa cadência e recuo elevado.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Caça-cabeças (Headhunter)",
+          "slot": "Cano",
+          "description": "Cano de sniper pesado que se destaca em dano por headshot, ao custo de pior recuo e menor cadência.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Dispersão (Scatter)",
+          "slot": "Cano",
+          "description": "Cano que espalha os tiros em um arco amplo e oferece dano muito alto a curta distância.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Dispersão ampla (Wide Scatter)",
+          "slot": "Cano",
+          "description": "Cano de dispersão extra-ampla que cria um cone de dano muito largo.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Dispersão estreita (Narrow Scatter)",
+          "slot": "Cano",
+          "description": "Cano de dispersão mais fechada, com alcance intermediário e foco mais estreito.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Silenciador (Silencer)",
+          "slot": "Cano",
+          "description": "Cano suprimido semelhante ao Assault; silencia os tiros, esconde o usuário do radar inimigo e troca dano/alcance por discrição.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Gatling",
+          "slot": "Cano",
+          "description": "Cano giratório com cadência extremamente alta, porém com baixa precisão.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Carregador padrão (Standard Magazine)",
+          "slot": "Carregador",
+          "description": "Carregador de referência padrão; em geral funciona bem em todas as situações e normalmente tem 50 munições, com a capacidade variando conforme o cano.",
+          "stats": {
+            "capacidade_por_cano": {
+              "Assalto_Assalto_Leve_Silenciador_Gatling": {
+                "tier_1": 50,
+                "tier_2": 52,
+                "tier_3": 53
+              },
+              "Sniper_Headhunter": {
+                "tier_1": 38,
+                "tier_2": 38,
+                "tier_3": 38
+              },
+              "Dispersao_Dispersao_Ampla_Dispersao_Estreita": {
+                "tier_1": 25,
+                "tier_2": 25,
+                "tier_3": 25
+              }
+            }
+          }
+        },
+        {
+          "name": "Alta capacidade (High Capacity)",
+          "slot": "Carregador",
+          "description": "Carregador com capacidade maior de munição, mas com dano por tiro reduzido.",
+          "stats": {
+            "comparativo_tier_1_vs_padrao": {
+              "dano": -0.54,
+              "tempo_de_recarga": "+1.60 s",
+              "tamanho_do_carregador": 50
+            },
+            "comparativo_tier_2_vs_padrao": {
+              "dano": 0.44,
+              "tempo_de_recarga": "+1.54 s",
+              "tamanho_do_carregador": 54
+            },
+            "comparativo_tier_3_vs_padrao": {
+              "dano": -0.38,
+              "tempo_de_recarga": "+1.50 s",
+              "tamanho_do_carregador": 56
+            }
+          }
+        },
+        {
+          "name": "Carregamento unitário (Shell Loading)",
+          "slot": "Carregador",
+          "description": "Carregador de alimentação individual com baixa capacidade e maior dano por tiro.",
+          "stats": {
+            "comparativo_tier_1_vs_padrao": {
+              "dano": 2.26,
+              "cadencia_de_tiro": -8.63,
+              "tempo_de_recarga": "+1.60 s",
+              "tamanho_do_carregador": -35,
+              "precisao_de_quadril": "-2,31%",
+              "estabilidade": "-15,29%"
+            },
+            "comparativo_tier_2_vs_padrao": {
+              "dano": 2.42,
+              "cadencia_de_tiro": -8.63,
+              "tempo_de_recarga": "+1.54 s",
+              "tamanho_do_carregador": -35,
+              "precisao_de_quadril": "-2,31%",
+              "estabilidade": "-15,29%"
+            },
+            "comparativo_tier_3_vs_padrao": {
+              "dano": 2.52,
+              "cadencia_de_tiro": -8.63,
+              "tempo_de_recarga": "+1.50 s",
+              "tamanho_do_carregador": -34,
+              "precisao_de_quadril": "-2,31%",
+              "estabilidade": "-15,29%"
+            }
+          }
+        },
+        {
+          "name": "Ferrolho manual (Bolt Action)",
+          "slot": "Carregador",
+          "description": "Carregador de tiro único que aumenta massivamente o dano, mas é ineficiente com canos de alta cadência.",
+          "stats": {
+            "comparativo_tier_1_vs_padrao": {
+              "dano": 6.74,
+              "cadencia_de_tiro": -11.3,
+              "tempo_de_recarga": "+0.56 s",
+              "tamanho_do_carregador": -49,
+              "precisao_de_quadril": "-4,73%",
+              "estabilidade": "-17,54%"
+            },
+            "comparativo_tier_2_vs_padrao": {
+              "dano": 6.98,
+              "cadencia_de_tiro": -11.29,
+              "tempo_de_recarga": "+0.49 s",
+              "tamanho_do_carregador": -49,
+              "precisao_de_quadril": "-4,73%",
+              "estabilidade": "-17,54%"
+            },
+            "comparativo_tier_3_vs_padrao": {
+              "dano": 7.15,
+              "cadencia_de_tiro": -11.27,
+              "tempo_de_recarga": "+0.44 s",
+              "tamanho_do_carregador": -49,
+              "precisao_de_quadril": "-4,73%",
+              "estabilidade": "-17,54%"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pulso (Pulse)",
+      "description": "Pulse é um tipo de chassis em Loadout. Ele dispara projéteis esféricos cuja aparência varia conforme o payload escolhido e oferece dano por tiro maior do que o Rifle, normalmente à custa de menor cadência.",
+      "stats": {
+        "dano": 8.7,
+        "alcance": 125.0,
+        "cadencia_de_tiro": 8.33,
+        "tempo_de_recarga": "1.60 s",
+        "tamanho_do_carregador": 50,
+        "precisao_de_quadril": "68,11%",
+        "precisao_mirando": "93,20%",
+        "estabilidade": 42.26
+      },
+      "specific_equipment": [
+        {
+          "name": "Sistema de guiagem a laser (Laser-Guidance System)",
+          "slot": "Mira",
+          "description": "Mira exclusiva de Pulse e Launcher que faz os projéteis seguirem em direção ao ponto para onde o jogador está mirando ao usar ADS.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Assalto (Assault)",
+          "slot": "Cano",
+          "description": "Cano padrão de cadência média, mais eficaz em alcance intermediário.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Assalto leve (Light Assault)",
+          "slot": "Cano",
+          "description": "Cano leve que oferece alta cadência de tiro em alcances curtos a médios.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Gatling",
+          "slot": "Cano",
+          "description": "Cano giratório com cadência extremamente alta, porém com baixa precisão.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Dispersão (Scatter)",
+          "slot": "Cano",
+          "description": "Cano de dispersão com arco amplo e dano muito alto a curta distância.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Dispersão ampla (Wide Scatter)",
+          "slot": "Cano",
+          "description": "Cano de dispersão extra-ampla que cria um cone de dano muito largo.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Dispersão estreita (Narrow Scatter)",
+          "slot": "Cano",
+          "description": "Cano de dispersão mais fechada, com alcance intermediário e foco mais estreito.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Silenciador (Silencer)",
+          "slot": "Cano",
+          "description": "Cano suprimido semelhante ao Assault; silencia os tiros, esconde o usuário do radar e troca dano/alcance por discrição.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Sniper",
+          "slot": "Cano",
+          "description": "Cano longo e pesado com alto dano por tiro, baixa cadência e recuo elevado.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Caça-cabeças (Headhunter)",
+          "slot": "Cano",
+          "description": "Cano de sniper pesado que se destaca em dano por headshot, com penalidades de recuo e cadência.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Carregado (Charged)",
+          "slot": "Gatilho",
+          "description": "Segure para carregar e solte para disparar uma única rajada poderosa.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Carregador padrão (Standard Magazine)",
+          "slot": "Carregador",
+          "description": "Carregador de referência padrão; em geral funciona bem em todas as situações e normalmente tem 50 munições, com a capacidade variando conforme o cano.",
+          "stats": {
+            "capacidade_por_cano": {
+              "Assalto_Assalto_Leve_Silenciador_Gatling": {
+                "tier_1": 50,
+                "tier_2": 52,
+                "tier_3": 53
+              },
+              "Sniper_Headhunter": {
+                "tier_1": 38,
+                "tier_2": 38,
+                "tier_3": 38
+              },
+              "Dispersao_Dispersao_Ampla_Dispersao_Estreita": {
+                "tier_1": 25,
+                "tier_2": 25,
+                "tier_3": 25
+              }
+            }
+          }
+        },
+        {
+          "name": "Alta capacidade (High Capacity)",
+          "slot": "Carregador",
+          "description": "Carregador com capacidade maior de munição, mas com dano por tiro reduzido.",
+          "stats": {
+            "comparativo_tier_1_vs_padrao": {
+              "dano": -0.54,
+              "tempo_de_recarga": "+1.60 s",
+              "tamanho_do_carregador": 50
+            },
+            "comparativo_tier_2_vs_padrao": {
+              "dano": 0.44,
+              "tempo_de_recarga": "+1.54 s",
+              "tamanho_do_carregador": 54
+            },
+            "comparativo_tier_3_vs_padrao": {
+              "dano": -0.38,
+              "tempo_de_recarga": "+1.50 s",
+              "tamanho_do_carregador": 56
+            }
+          }
+        },
+        {
+          "name": "Carregamento unitário (Shell Loading)",
+          "slot": "Carregador",
+          "description": "Carregador de alimentação individual com baixa capacidade e maior dano por tiro.",
+          "stats": {
+            "comparativo_tier_1_vs_padrao": {
+              "dano": 2.26,
+              "cadencia_de_tiro": -8.63,
+              "tempo_de_recarga": "+1.60 s",
+              "tamanho_do_carregador": -35,
+              "precisao_de_quadril": "-2,31%",
+              "estabilidade": "-15,29%"
+            },
+            "comparativo_tier_2_vs_padrao": {
+              "dano": 2.42,
+              "cadencia_de_tiro": -8.63,
+              "tempo_de_recarga": "+1.54 s",
+              "tamanho_do_carregador": -35,
+              "precisao_de_quadril": "-2,31%",
+              "estabilidade": "-15,29%"
+            },
+            "comparativo_tier_3_vs_padrao": {
+              "dano": 2.52,
+              "cadencia_de_tiro": -8.63,
+              "tempo_de_recarga": "+1.50 s",
+              "tamanho_do_carregador": -34,
+              "precisao_de_quadril": "-2,31%",
+              "estabilidade": "-15,29%"
+            }
+          }
+        },
+        {
+          "name": "Ferrolho manual (Bolt Action)",
+          "slot": "Carregador",
+          "description": "Carregador de tiro único que aumenta massivamente o dano, mas é ineficiente com canos de alta cadência.",
+          "stats": {
+            "comparativo_tier_1_vs_padrao": {
+              "dano": 6.74,
+              "cadencia_de_tiro": -11.3,
+              "tempo_de_recarga": "+0.56 s",
+              "tamanho_do_carregador": -49,
+              "precisao_de_quadril": "-4,73%",
+              "estabilidade": "-17,54%"
+            },
+            "comparativo_tier_2_vs_padrao": {
+              "dano": 6.98,
+              "cadencia_de_tiro": -11.29,
+              "tempo_de_recarga": "+0.49 s",
+              "tamanho_do_carregador": -49,
+              "precisao_de_quadril": "-4,73%",
+              "estabilidade": "-17,54%"
+            },
+            "comparativo_tier_3_vs_padrao": {
+              "dano": 7.15,
+              "cadencia_de_tiro": -11.27,
+              "tempo_de_recarga": "+0.44 s",
+              "tamanho_do_carregador": -49,
+              "precisao_de_quadril": "-4,73%",
+              "estabilidade": "-17,54%"
+            }
+          }
+        },
+        {
+          "name": "Dinâmica padrão (Standard Dynamics)",
+          "slot": "Dinâmica",
+          "description": "Dinâmica padrão. Os projéteis de Pulse viajam em velocidade média-alta e param ao impactar.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Saltitante (Bouncy)",
+          "slot": "Dinâmica",
+          "description": "Os projéteis de Pulse viajam em velocidade média e quicam quando atingem uma superfície, mas não depois de acertarem jogadores.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Quicante (Skipping)",
+          "slot": "Dinâmica",
+          "description": "Desbloqueável após Bouncy. Projétil em arco e quicante que ricocheteia várias vezes no chão.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Espiral (Corkscrew)",
+          "slot": "Dinâmica",
+          "description": "Propulsão em espiral que envia os projéteis para a frente em trajetória de saca-rolhas.",
+          "stats": {
+            "bonus_de_dano_tier_2_para_pulse": "+0,03%",
+            "bonus_de_dano_tier_3_para_pulse": "+0,02%"
+          }
+        },
+        {
+          "name": "Pulso lento (Slow Pulse)",
+          "slot": "Dinâmica",
+          "description": "Desbloqueável após Corkscrew. Viaja em baixa velocidade e para ao impactar.",
+          "stats": {
+            "status": "não especificado"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Feixe (Beam)",
+      "description": "Beam é um tipo de chassis em Loadout. Armas de feixe causam dano contínuo com precisão pontual e usam um medidor de calor no lugar de carregadores convencionais.",
+      "stats": {
+        "dano": 41.99,
+        "alcance": 125.0,
+        "cadencia_de_tiro": 15.02,
+        "tempo_de_recarga": "0.77 s",
+        "capacidade_termica": 35,
+        "precisao_de_quadril": "100,00%",
+        "precisao_mirando": "100,00%",
+        "estabilidade": 42.26
+      },
+      "specific_equipment": [
+        {
+          "name": "Assalto (Assault)",
+          "slot": "Cano",
+          "description": "Cano padrão de cadência média, mais eficaz em alcance intermediário.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Sniper",
+          "slot": "Cano",
+          "description": "Cano longo e pesado com alto dano por tiro, baixa cadência e recuo elevado.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Assalto leve (Light Assault)",
+          "slot": "Cano",
+          "description": "Cano leve que oferece alta cadência de tiro em alcances curtos a médios.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Caça-cabeças (Headhunter)",
+          "slot": "Cano",
+          "description": "Cano de sniper pesado que se destaca em dano por headshot, com penalidades de recuo e cadência.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Gatling",
+          "slot": "Cano",
+          "description": "Cano giratório com cadência extremamente alta, porém com baixa precisão.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Silenciador (Silencer)",
+          "slot": "Cano",
+          "description": "Cano suprimido semelhante ao Assault; silencia o disparo e esconde o usuário do radar, ao custo de dano e alcance.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Carregado (Charged)",
+          "slot": "Gatilho",
+          "description": "Segure para carregar e solte para disparar uma única rajada poderosa.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Resfriamento padrão (Standard Cooling)",
+          "slot": "Resfriamento",
+          "description": "Peça de resfriamento padrão para Beam. Resfria o feixe a uma taxa moderada e possui uma pequena ventilação que permite dissipar calor mais rapidamente.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Dissipador de calor (Heatsink)",
+          "slot": "Resfriamento",
+          "description": "Peça de resfriamento que aumenta a capacidade total de calor, mas ventila a uma taxa de resfriamento menor.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Resfriamento líquido (Liquid Cooling)",
+          "slot": "Resfriamento",
+          "description": "Peça de resfriamento que oferece ventilação muito eficiente do calor do feixe, mas reduz a capacidade total de calor.",
+          "stats": {
+            "status": "não especificado"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Lançador (Launcher)",
+      "description": "Launchers são um tipo de chassis em Loadout, notáveis por foguetes e outros comportamentos explosivos de projétil, incluindo variantes em arco, minas adesivas e projéteis que rastejam pelo chão.",
+      "stats": {
+        "dano": 51.64,
+        "alcance": 50.0,
+        "cadencia_de_tiro": 0.59,
+        "tempo_de_recarga": "1.69 s",
+        "tamanho_do_carregador": 1,
+        "precisao_de_quadril": "60,00%",
+        "precisao_mirando": "96,13%",
+        "estabilidade": 29.71
+      },
+      "specific_equipment": [
+        {
+          "name": "Porta de exaustão (Exhaust Port)",
+          "slot": "Coronha",
+          "description": "Coronha exclusiva de Launcher listada explicitamente na visão geral de coronhas; não foi localizada, nas páginas consultadas, uma descrição técnica mais completa.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Sistema de guiagem a laser (Laser-Guidance System)",
+          "slot": "Mira",
+          "description": "Mira exclusiva de Pulse e Launcher que faz os projéteis seguirem em direção ao ponto para onde o jogador está mirando ao usar ADS.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Controle remoto (Remote Control)",
+          "slot": "Mira",
+          "description": "Listada como opção de mira de Launcher. As páginas consultadas não forneceram descrição autônoma detalhada para esta peça.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Gaiola (Cage)",
+          "slot": "Cano",
+          "description": "Cano padrão de Launcher: uma estrutura leve que oferece equilíbrio entre precisão e estabilidade.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Cano triplo (Tri-Barrel)",
+          "slot": "Cano",
+          "description": "Carrega três foguetes para uma cadência média e dano moderado.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Toob",
+          "slot": "Cano",
+          "description": "Cano de Launcher de peso intermediário, mais fácil de recarregar, mas com raio de explosão reduzido.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Cano quádruplo (Quad-Barrel)",
+          "slot": "Cano",
+          "description": "Desbloqueável após Tri-Barrel. Carrega quatro foguetes para cadência média e dano médio.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Pesado (Heavy)",
+          "slot": "Cano",
+          "description": "Cano pesado de Launcher que aumenta o raio de explosão e a estabilidade, mas reduz a cadência de tiro e diminui a velocidade dos foguetes, além de afetar a recarga.",
+          "stats": {
+            "variacao_da_cadencia_de_tiro": -0.3,
+            "variacao_do_tempo_de_recarga": "-0.85 s",
+            "variacao_do_carregador": 1
+          }
+        },
+        {
+          "name": "Hexacano (Hexabarrel)",
+          "slot": "Cano",
+          "description": "Desbloqueável após Quad-Barrel. Carrega seis foguetes, oferecendo alta cadência e baixo dano.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Pentacano (Pentabarrel)",
+          "slot": "Cano",
+          "description": "Desbloqueável após Quad-Barrel. Carrega cinco foguetes, oferecendo alta cadência e dano médio.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Salva (Salvo)",
+          "slot": "Gatilho",
+          "description": "Gatilho de Launcher que carrega múltiplos foguetes e os dispara juntos, em um cone horizontal, quando liberado.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Foguete (Rocket)",
+          "slot": "Propulsão",
+          "description": "Listada como opção de propulsão de Launcher; as páginas consultadas não forneceram descrição autônoma detalhada.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Trajetória lobada (Lobbed)",
+          "slot": "Propulsão",
+          "description": "Listada como opção de propulsão de Launcher; notas de atualização mencionam que sua velocidade foi reduzida para corresponder à propulsão Rocket, mas não foi localizada uma descrição técnica autônoma.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Ágil (Agile)",
+          "slot": "Propulsão",
+          "description": "Listada como opção de propulsão de Launcher; notas de atualização mencionam mudanças de tier/classe, mas não foi localizada uma descrição autônoma detalhada.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Espiral (Corkscrew)",
+          "slot": "Propulsão",
+          "description": "Propulsão em espiral para foguetes que envia os projéteis para a frente em trajetória de saca-rolhas e causa ligeiramente mais dano do que o foguete básico.",
+          "stats": {
+            "bonus_de_dano_tier_2_para_launcher": "+0,06%",
+            "bonus_de_dano_tier_3_para_launcher": "+0,04%"
+          }
+        },
+        {
+          "name": "Turbo",
+          "slot": "Propulsão",
+          "description": "Listada como opção de propulsão de Launcher; as páginas consultadas não trouxeram descrição autônoma detalhada.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Superlento (Super-Slow)",
+          "slot": "Propulsão",
+          "description": "Listada como opção de propulsão de Launcher; as páginas consultadas não trouxeram descrição autônoma detalhada.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Morteiro (Mortar)",
+          "slot": "Propulsão",
+          "description": "Listada como opção de propulsão de Launcher; as páginas consultadas não trouxeram descrição autônoma detalhada.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Rastejante (Scuttle)",
+          "slot": "Propulsão",
+          "description": "Listada como opção de propulsão de Launcher; a página de Tesla menciona interações com projéteis Scuttle, mas não foi encontrada descrição técnica autônoma.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Super-rastejante (Super-Scuttle)",
+          "slot": "Propulsão",
+          "description": "Listada como opção de propulsão de Launcher; a página de Tesla menciona interações com projéteis Super-Scuttle, mas não foi encontrada descrição técnica autônoma.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Impacto (Impact)",
+          "slot": "Casco",
+          "description": "Casco metálico padrão que explode ao impacto.",
+          "stats": {
+            "alcance": "todos"
+          }
+        },
+        {
+          "name": "Saltitante (Bouncing)",
+          "slot": "Casco",
+          "description": "Casco emborrachado que quica ao atingir superfícies.",
+          "stats": {
+            "alcance": "todos"
+          }
+        },
+        {
+          "name": "Aderente (Sticky)",
+          "slot": "Casco",
+          "description": "Casco com superfície aderente que gruda em superfícies e jogadores, podendo ser usado para criar minas.",
+          "stats": {
+            "alcance": "todos"
+          }
+        },
+        {
+          "name": "Rebote (Rebounding)",
+          "slot": "Casco",
+          "description": "Casco extra-saltitante que rebate várias vezes antes de detonar.",
+          "stats": {
+            "alcance": "todos",
+            "bonus_de_dano_tier_3": "+0.11"
+          }
+        },
+        {
+          "name": "Contato (Contact)",
+          "slot": "Detonador",
+          "description": "Listado como opção de detonador de Launcher; não foi encontrada descrição técnica autônoma nas páginas consultadas.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Manual",
+          "slot": "Detonador",
+          "description": "Listado como opção de detonador de Launcher; não foi encontrada descrição técnica autônoma nas páginas consultadas.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Proximidade (Proximity)",
+          "slot": "Detonador",
+          "description": "Listado como opção de detonador de Launcher; notas de atualização mencionam resposta mais rápida do gatilho e ajustes de balanceamento, mas não foi encontrada descrição técnica autônoma.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Temporizado (Timed)",
+          "slot": "Detonador",
+          "description": "Listado como opção de detonador de Launcher; não foi encontrada descrição técnica autônoma nas páginas consultadas.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Explosivo (Explosive)",
+          "slot": "Dispersão",
+          "description": "Listado como opção de dispersão de Launcher; não foi encontrada descrição técnica autônoma nas páginas consultadas.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Fragmentação (Cluster)",
+          "slot": "Dispersão",
+          "description": "Listado como opção de dispersão de Launcher; não foi encontrada descrição técnica autônoma nas páginas consultadas.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Flak",
+          "slot": "Dispersão",
+          "description": "Listado como opção de dispersão de Launcher; não foi encontrada descrição técnica autônoma nas páginas consultadas.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Fragmentação quádrupla (Quad Cluster)",
+          "slot": "Dispersão",
+          "description": "Listado como opção de dispersão de Launcher; notas de atualização identificam Quad Cluster como peça de classe 2 em uma build específica, mas não foi encontrada descrição técnica autônoma.",
+          "stats": {
+            "status": "não especificado"
+          }
+        },
+        {
+          "name": "Fragmentação extra-ampla (Extra Wide Cluster)",
+          "slot": "Dispersão",
+          "description": "Listado como opção de dispersão de Launcher; as páginas consultadas não trouxeram descrição autônoma detalhada.",
+          "stats": {
+            "status": "não especificado"
+          }
+        }
+      ]
+    }
+  ]
+}

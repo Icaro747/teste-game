@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f56e814ad93c0e4fb00f992c9217f85, type: 3}
+  m_Name: New Weapon Loadout SO
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponLoadoutSO
+  chassis: 0
+  stock: {fileID: 0}
+  sight: {fileID: 0}
+  trigger: {fileID: 0}
+  payload: {fileID: 0}
+  magazine: {fileID: 0}
+  barrel: {fileID: 0}
+  dynamic: {fileID: 0}
+  cooling: {fileID: 0}
+  propulsion: {fileID: 0}
+  hull: {fileID: 0}
+  detonator: {fileID: 0}
+  dispersion: {fileID: 0}
+  baseStats:
+    damage: 7.23
+    range: 125
+    fireRate: 11.76
+    reloadTime: 1.6
+    magazineSize: 50
+    hipAccuracy: 0.37
+    adsAccuracy: 0.81
+    stability: 42.26
+    heatCapacity: 0
