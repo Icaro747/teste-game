@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77c0ccf7c15791e4086e414908237e04, type: 3}
+  m_Name: 'Mira de ferro (Iron Sights)'
+  m_EditorClassIdentifier: Assembly-CSharp::SightPartSO
+  partName: 'Mira de ferro (Iron Sights)'
+  description: 'Mira padrão. Ao mirar, ela apenas aproxima a câmera; não oferece ampliação óptica real.'
+  statDelta:
+    damage: 0
+    range: 0
+    fireRate: 0
+    magazineSize: 0
+    reloadTime: 0
+    heatCapacity: 0
+    hipSpread: 0
+    adsSpread: 0
+    moveSpreadPenalty: 0
+    spreadPerShot: 0
+    spreadRecovery: 0
+    recoilStrength: 0
+    recoilControl: 0
+    recoilRecovery: 0
+    stability: 0
+    adsSpeed: 0
+  zoomMultiplier: 0
+  showHealthBars: 0
+  xRayVision: 0
+  laserGuidance: 0
+  remoteControl: 0

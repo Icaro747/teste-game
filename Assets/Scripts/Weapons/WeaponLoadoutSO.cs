@@ -64,7 +64,9 @@ public class WeaponLoadoutSO : ScriptableObject
             damage            = Mathf.Max(0f, b.damage            * (1f + totalDelta.damage)),
             range             = Mathf.Max(0f, b.range             * (1f + totalDelta.range)),
             fireRate          = Mathf.Max(0f, b.fireRate          * (1f + totalDelta.fireRate)),
-            magazineSize      = Mathf.Max(1,  Mathf.RoundToInt(b.magazineSize * (1f + totalDelta.magazineSize))),
+            magazineSize      = magazine != null
+                ? Mathf.Max(1, magazine.GetCapacityForBarrel(barrel))
+                : Mathf.Max(1, Mathf.RoundToInt(b.magazineSize * (1f + totalDelta.magazineSize))),
             reloadTime        = Mathf.Max(0f, b.reloadTime        * (1f + totalDelta.reloadTime)),
             heatCapacity      = Mathf.Max(0f, b.heatCapacity      * (1f + totalDelta.heatCapacity)),
             hipSpread         = Mathf.Max(0f, b.hipSpread         * (1f + totalDelta.hipSpread)),

@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88d6eb310a0ba0342877a56fc82cd3dd, type: 3}
+  m_Name: WeaponPartDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponPartDatabaseSO
+  stocks:
+  - {fileID: 11400000, guid: 9d01d665bae5464bbb2bb0c967e88401, type: 2}
+  - {fileID: 11400000, guid: 09250accde88480eb68a8b46a7197005, type: 2}
+  - {fileID: 11400000, guid: a4cf0cf520ee466f85a2d428e68f4379, type: 2}
+  - {fileID: 11400000, guid: 67f2e6bd8b6d4adabd504eb60b82f097, type: 2}
+  - {fileID: 11400000, guid: f97c855ba67d49d1b4d6ba215214fb6c, type: 2}
+  - {fileID: 11400000, guid: 5d4a975b3ed5442598dc366d4e384e21, type: 2}
+  sights:
+  - {fileID: 11400000, guid: 06db6d3ffff843f7899b9b4e256fdc64, type: 2}
+  - {fileID: 11400000, guid: 6f1778781912494f92925a85574eca81, type: 2}
+  - {fileID: 11400000, guid: cbb6a96e089540cb853219e13e89a553, type: 2}
+  - {fileID: 11400000, guid: cd7a0e3d8d3a4521bdcae69e3d01e12a, type: 2}
+  - {fileID: 11400000, guid: d47e027a58fe4aafb63b71b4adab2f9c, type: 2}
+  - {fileID: 11400000, guid: 6fa2e7877b2d4120b766347a74402468, type: 2}
+  - {fileID: 11400000, guid: 681e6c3de5b841beaf61be8a4880dba9, type: 2}
+  - {fileID: 11400000, guid: 04585284cb094e918e495792dce5c67f, type: 2}
+  triggers:
+  - {fileID: 11400000, guid: 9e6897e2435b4ee6a6563f14b7d8bf08, type: 2}
+  - {fileID: 11400000, guid: d7b9abf0198b45dda3d225d2ac788c85, type: 2}
+  - {fileID: 11400000, guid: 1442ed6eafb845df8895d6521f92328b, type: 2}
+  - {fileID: 11400000, guid: 45afb2d772f74dc0809b206e57735e44, type: 2}
+  - {fileID: 11400000, guid: 8d97d0abb90d44988f0652c95c866cf4, type: 2}
+  - {fileID: 11400000, guid: c11f9df33f5448b6adc55bb4743c799c, type: 2}
+  - {fileID: 11400000, guid: c1a56d0c73fb444f97b517d811aea177, type: 2}
+  payloads:
+  - {fileID: 11400000, guid: fe3f9f8645b54e4b96010be4c90f963f, type: 2}
+  - {fileID: 11400000, guid: cf143bfb34b14373822c02743287a7b6, type: 2}
+  - {fileID: 11400000, guid: f35e72acafb44401bc3794c6d2cca0aa, type: 2}
+  - {fileID: 11400000, guid: 62aeefa4996949ad9ec9055ae6b01a76, type: 2}
+  - {fileID: 11400000, guid: 08873638c1c94fdf986598b4664a7a35, type: 2}
+  magazines:
+  - {fileID: 11400000, guid: 642d4a343e64436691720542b2b40b84, type: 2}
+  - {fileID: 11400000, guid: ed1add15ea494684a8d0357df506147d, type: 2}
+  - {fileID: 11400000, guid: 902ad2967246443ea079fbacb54d1c0e, type: 2}
+  - {fileID: 11400000, guid: 3947fd1761334b4db7b5bde0396944c4, type: 2}
+  barrels:
+  - {fileID: 11400000, guid: 8df98ccfbdca4c818ac80ec127a6725d, type: 2}
+  - {fileID: 11400000, guid: d8b6d51fb4a24dbd938860d47925ac1b, type: 2}
+  - {fileID: 11400000, guid: f427931a09c74967a65a58a0eca6b80d, type: 2}
+  - {fileID: 11400000, guid: 5e79491777c84147b9a820140b887e91, type: 2}
+  - {fileID: 11400000, guid: 0396c1f35fb744b0a950df03d52e3a65, type: 2}
+  - {fileID: 11400000, guid: cfb87015de0a4fcd9252df9c5b226b26, type: 2}
+  - {fileID: 11400000, guid: 7c315e39378a4a0cb50fdfaca53ea8f8, type: 2}
+  - {fileID: 11400000, guid: 4dbb17f8151447be9dde8149e842a8d2, type: 2}
+  - {fileID: 11400000, guid: b1cbb362ff5247ccb33bb21909bc95d4, type: 2}
+  - {fileID: 11400000, guid: a1d2fb7b7ed8456d9d465fa1b434735b, type: 2}
+  - {fileID: 11400000, guid: e877e77ba8a6462fa086c0ec72bf5535, type: 2}
+  - {fileID: 11400000, guid: d60680cf8e98417c82960c952ffe1d95, type: 2}
+  - {fileID: 11400000, guid: 91ecbb4c169f421dada0a610c8071001, type: 2}
+  - {fileID: 11400000, guid: e688c4bc8f7b4a42bf032d577e878caa, type: 2}
+  - {fileID: 11400000, guid: c345b7a8ce1f45a4bdd38a705ebc8cdf, type: 2}
+  - {fileID: 11400000, guid: eb6d5f78de3c41d3aa9ee3780eec3676, type: 2}
+  dynamics:
+  - {fileID: 11400000, guid: eca7e968164e417db06c243973b660cf, type: 2}
+  - {fileID: 11400000, guid: 3b6515338d454f52bf8989b819ebfb0a, type: 2}
+  - {fileID: 11400000, guid: ba7e0479d6f14d90b18fdebaa9bda37c, type: 2}
+  - {fileID: 11400000, guid: 0ded1fe7167344d4a40d684a6a90abbd, type: 2}
+  - {fileID: 11400000, guid: fec985f2999c49d7869faaa87db91a66, type: 2}
+  coolings:
+  - {fileID: 11400000, guid: 9c5dafaf68954a45a2405e0b0e6bf49d, type: 2}
+  - {fileID: 11400000, guid: 89b02feaa3a54840b82698097bd22260, type: 2}
+  - {fileID: 11400000, guid: b40af3cfba27448fa449a0b019f0b6b7, type: 2}
+  propulsions:
+  - {fileID: 11400000, guid: 85803588a1584e7bb2ea3cac0e76285f, type: 2}
+  - {fileID: 11400000, guid: 7c48ab17a2fa4b46b1dc706e292c41a7, type: 2}
+  - {fileID: 11400000, guid: 492b48edbd374bbca6ce21c02178e996, type: 2}
+  - {fileID: 11400000, guid: 7fa44c324a9045f6b41544e011ec5d96, type: 2}
+  - {fileID: 11400000, guid: a19f441ad3264f249c877d4eea995fee, type: 2}
+  - {fileID: 11400000, guid: c19291aca1084e8fa7765c4e1dc6e71f, type: 2}
+  - {fileID: 11400000, guid: 666a4e1e9b2648b49931a595c361fc97, type: 2}
+  - {fileID: 11400000, guid: fa1c1c43584d4e30aa165382c8668102, type: 2}
+  - {fileID: 11400000, guid: 5749d287d5184ed09b06d46b234e1455, type: 2}
+  hulls:
+  - {fileID: 11400000, guid: c34423ebc63440b3a602a27be95710d1, type: 2}
+  - {fileID: 11400000, guid: 87886bc324c34931b1769f4ad3b8ec33, type: 2}
+  - {fileID: 11400000, guid: 4e7a6a3960e9431bba83ee48be108ab9, type: 2}
+  - {fileID: 11400000, guid: da9bd0d0121a43afb1961fea2ca65c05, type: 2}
+  detonators:
+  - {fileID: 11400000, guid: b12ee8eef33e43ed8220ba64563d769b, type: 2}
+  - {fileID: 11400000, guid: e31c30e29cb94fdf9d90d94955a1f9d8, type: 2}
+  - {fileID: 11400000, guid: b9c1cd9d06754b5c94857c80e9ab03c3, type: 2}
+  - {fileID: 11400000, guid: 04b2ff43e1794d2e955f37ff450dee46, type: 2}
+  dispersions:
+  - {fileID: 11400000, guid: 2534544239ce440ba2a45d13ffb9cfb6, type: 2}
+  - {fileID: 11400000, guid: 1b2ecf10f2b443c2a68c9025fb4ebcf7, type: 2}
+  - {fileID: 11400000, guid: 456a01c6c48e4a3daf97d13d7275066e, type: 2}
+  - {fileID: 11400000, guid: 3fededb5b9804c22be53cfd12b9a6152, type: 2}
+  - {fileID: 11400000, guid: adf5430507984e259d7b37f14ec6d423, type: 2}

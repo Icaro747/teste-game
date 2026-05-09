@@ -35,7 +35,7 @@ public class PlayerHud : MonoBehaviour
     public void SetCrosshairVisible(bool visible)
     {
         if (crosshairHud != null)
-            crosshairHud.gameObject.SetActive(visible);
+            crosshairHud.SetVisible(visible);
     }
 
     public void SetWeaponController(WeaponController controller)

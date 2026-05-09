@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb37fd1e593a2b542b791e203d0d1f93, type: 3}
+  m_Name: 'Pesado (Heavy)'
+  m_EditorClassIdentifier: Assembly-CSharp::BarrelPartSO
+  partName: 'Pesado (Heavy)'
+  description: 'Cano pesado de Launcher que aumenta o raio de explosão e a estabilidade, mas reduz a cadência de tiro e diminui a velocidade dos foguetes, além de afetar a recarga.'
+  statDelta:
+    damage: 0
+    range: 0
+    fireRate: -0.508
+    magazineSize: 0
+    reloadTime: 0.503
+    heatCapacity: 0
+    hipSpread: 0
+    adsSpread: 0
+    moveSpreadPenalty: 0
+    spreadPerShot: 0
+    spreadRecovery: 0
+    recoilStrength: 0
+    recoilControl: 0
+    recoilRecovery: 0
+    stability: 0.20
+    adsSpeed: 0
+  barrelType: 15
+  efficientZone: 1
+  projectileCount: 1
+  explosionRadius: 3
+  suppressed: 0

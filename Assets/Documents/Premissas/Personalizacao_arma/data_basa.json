@@ -385,6 +385,11 @@
           "slot": "Carregador",
           "description": "Carregador com capacidade maior de munição, mas com dano por tiro reduzido.",
           "stats": {
+            "capacidade_por_cano": {
+              "Assalto_Assalto_Leve_Silenciador_Gatling": {"tier_1": 100},
+              "Sniper_Headhunter": {"tier_1": 75},
+              "Dispersao_Dispersao_Ampla_Dispersao_Estreita": {"tier_1": 50}
+            },
             "comparativo_tier_1_vs_padrao": {
               "dano": -0.54,
               "tempo_de_recarga": "+1.60 s",
@@ -407,6 +412,11 @@
           "slot": "Carregador",
           "description": "Carregador de alimentação individual com baixa capacidade e maior dano por tiro.",
           "stats": {
+            "capacidade_por_cano": {
+              "Assalto_Assalto_Leve_Silenciador_Gatling": {"tier_1": 15},
+              "Sniper_Headhunter": {"tier_1": 11},
+              "Dispersao_Dispersao_Ampla_Dispersao_Estreita": {"tier_1": 8}
+            },
             "comparativo_tier_1_vs_padrao": {
               "dano": 2.26,
               "cadencia_de_tiro": -8.63,
@@ -438,6 +448,11 @@
           "slot": "Carregador",
           "description": "Carregador de tiro único que aumenta massivamente o dano, mas é ineficiente com canos de alta cadência.",
           "stats": {
+            "capacidade_por_cano": {
+              "Assalto_Assalto_Leve_Silenciador_Gatling": {"tier_1": 1},
+              "Sniper_Headhunter": {"tier_1": 1},
+              "Dispersao_Dispersao_Ampla_Dispersao_Estreita": {"tier_1": 1}
+            },
             "comparativo_tier_1_vs_padrao": {
               "dano": 6.74,
               "cadencia_de_tiro": -11.3,
@@ -640,6 +655,11 @@
           "slot": "Carregador",
           "description": "Carregador com capacidade maior de munição, mas com dano por tiro reduzido.",
           "stats": {
+            "capacidade_por_cano": {
+              "Assalto_Assalto_Leve_Silenciador_Gatling": {"tier_1": 100},
+              "Sniper_Headhunter": {"tier_1": 75},
+              "Dispersao_Dispersao_Ampla_Dispersao_Estreita": {"tier_1": 50}
+            },
             "comparativo_tier_1_vs_padrao": {
               "dano": -0.54,
               "tempo_de_recarga": "+1.60 s",
@@ -662,6 +682,11 @@
           "slot": "Carregador",
           "description": "Carregador de alimentação individual com baixa capacidade e maior dano por tiro.",
           "stats": {
+            "capacidade_por_cano": {
+              "Assalto_Assalto_Leve_Silenciador_Gatling": {"tier_1": 15},
+              "Sniper_Headhunter": {"tier_1": 11},
+              "Dispersao_Dispersao_Ampla_Dispersao_Estreita": {"tier_1": 8}
+            },
             "comparativo_tier_1_vs_padrao": {
               "dano": 2.26,
               "cadencia_de_tiro": -8.63,
@@ -693,6 +718,11 @@
           "slot": "Carregador",
           "description": "Carregador de tiro único que aumenta massivamente o dano, mas é ineficiente com canos de alta cadência.",
           "stats": {
+            "capacidade_por_cano": {
+              "Assalto_Assalto_Leve_Silenciador_Gatling": {"tier_1": 1},
+              "Sniper_Headhunter": {"tier_1": 1},
+              "Dispersao_Dispersao_Ampla_Dispersao_Estreita": {"tier_1": 1}
+            },
             "comparativo_tier_1_vs_padrao": {
               "dano": 6.74,
               "cadencia_de_tiro": -11.3,

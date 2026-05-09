@@ -29,9 +29,16 @@ MonoBehaviour:
     damage: 7.23
     range: 125
     fireRate: 11.76
-    reloadTime: 1.6
     magazineSize: 50
-    hipAccuracy: 0.37
-    adsAccuracy: 0.81
-    stability: 42.26
+    reloadTime: 1.6
     heatCapacity: 0
+    hipSpread: 0.37
+    adsSpread: 0.81
+    moveSpreadPenalty: 0
+    spreadPerShot: 0
+    spreadRecovery: 0
+    recoilStrength: 0
+    recoilControl: 0
+    recoilRecovery: 0
+    stability: 42.26
+    adsSpeed: 0

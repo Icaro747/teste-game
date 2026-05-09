@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78017701945685d48b3c12315b96aea9, type: 3}
+  m_Name: 'Carregamento unitário (Shell Loading)'
+  m_EditorClassIdentifier: Assembly-CSharp::MagazinePartSO
+  partName: 'Carregamento unitário (Shell Loading)'
+  description: 'Carregador de alimentação individual com baixa capacidade e maior dano por tiro.'
+  statDelta:
+    damage: 0.313
+    range: 0
+    fireRate: -0.734
+    magazineSize: 0
+    reloadTime: 1.0
+    heatCapacity: 0
+    hipSpread: 0.063
+    adsSpread: 0
+    moveSpreadPenalty: 0
+    spreadPerShot: 0
+    spreadRecovery: 0
+    recoilStrength: 0
+    recoilControl: 0
+    recoilRecovery: 0
+    stability: -0.362
+    adsSpeed: 0
+  magType: 2
+  standardGroupCapacity: 15
+  precisionGroupCapacity: 11
+  scatterGroupCapacity: 8

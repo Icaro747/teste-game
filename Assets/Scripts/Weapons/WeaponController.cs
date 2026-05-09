@@ -186,7 +186,9 @@ public class WeaponController : MonoBehaviour
         if (Time.time < _nextFireTime) return;
         if (_currentAmmo <= 0) { TryReload(); return; }
 
-        _nextFireTime = Time.time + 1f / _stats.fireRate;
+        _nextFireTime = _stats.fireRate > 0f
+            ? Time.time + 1f / _stats.fireRate
+            : Time.time;
         ConsumeAndFire(damageMultiplier);
     }
 
@@ -346,6 +348,7 @@ public class WeaponController : MonoBehaviour
         Debug.Log($"Recarregando… {_stats.reloadTime:F2}s");
         yield return new WaitForSeconds(_stats.reloadTime);
         _currentAmmo = _stats.magazineSize;
+        _nextFireTime = 0f;
         _isReloading = false;
         _reloadCoroutine = null;
         Debug.Log("Recarga concluída.");

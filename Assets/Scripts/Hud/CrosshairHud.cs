@@ -47,6 +47,14 @@ public class CrosshairHud : MonoBehaviour
         ApplyState();
     }
 
+    public void SetVisible(bool visible)
+    {
+        EnsureElements();
+
+        if (crosshairRoot != null)
+            crosshairRoot.gameObject.SetActive(visible);
+    }
+
     private void EnsureElements()
     {
         if (crosshairRoot == null)

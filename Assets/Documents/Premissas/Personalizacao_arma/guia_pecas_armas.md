@@ -272,6 +272,14 @@ O carregador fica **abaixo e atrás do cano**. Define capacidade de munição, d
 | 2 | +0,44 | +1,54 s | 54 |
 | 3 | −0,38 | +1,50 s | 56 |
 
+*Capacidade da Alta capacidade por tipo de cano*
+
+| Canos | Tier 1 |
+|---|---|
+| Assalto / Assalto Leve / Silenciador / Gatling | 100 |
+| Sniper / Headhunter | 75 |
+| Dispersão / Dispersão Ampla / Dispersão Estreita | 50 |
+
 **Carregamento unitário**
 
 | Tier | Dano | Cadência | Recarga | Carregador | Precisão quadril | Estabilidade |
@@ -280,6 +288,14 @@ O carregador fica **abaixo e atrás do cano**. Define capacidade de munição, d
 | 2 | +2,42 | −8,63 | +1,54 s | −35 | −2,31% | −15,29% |
 | 3 | +2,52 | −8,63 | +1,50 s | −34 | −2,31% | −15,29% |
 
+*Capacidade do Carregamento unitário por tipo de cano*
+
+| Canos | Tier 1 |
+|---|---|
+| Assalto / Assalto Leve / Silenciador / Gatling | 15 |
+| Sniper / Headhunter | 11 |
+| Dispersão / Dispersão Ampla / Dispersão Estreita | 8 |
+
 **Ferrolho manual**
 
 | Tier | Dano | Cadência | Recarga | Carregador | Precisão quadril | Estabilidade |
@@ -287,6 +303,12 @@ O carregador fica **abaixo e atrás do cano**. Define capacidade de munição, d
 | 1 | +6,74 | −11,30 | +0,56 s | −49 | −4,73% | −17,54% |
 | 2 | +6,98 | −11,29 | +0,49 s | −49 | −4,73% | −17,54% |
 | 3 | +7,15 | −11,27 | +0,44 s | −49 | −4,73% | −17,54% |
+
+*Capacidade do Ferrolho manual por tipo de cano*
+
+| Canos | Tier 1 |
+|---|---|
+| Todos os grupos | 1 |
 
 ---
 

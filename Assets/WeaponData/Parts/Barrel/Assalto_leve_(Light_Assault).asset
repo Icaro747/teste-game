@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb37fd1e593a2b542b791e203d0d1f93, type: 3}
+  m_Name: 'Assalto leve (Light Assault)'
+  m_EditorClassIdentifier: Assembly-CSharp::BarrelPartSO
+  partName: 'Assalto leve (Light Assault)'
+  description: 'Cano leve que oferece alta cadência de tiro em alcances curtos a médios.'
+  statDelta:
+    damage: 0
+    range: 0
+    fireRate: 0.5
+    magazineSize: 0
+    reloadTime: 0
+    heatCapacity: 0
+    hipSpread: 0
+    adsSpread: 0
+    moveSpreadPenalty: 0
+    spreadPerShot: 0
+    spreadRecovery: 0
+    recoilStrength: 0
+    recoilControl: 0
+    recoilRecovery: 0
+    stability: 0
+    adsSpeed: 0
+  barrelType: 1
+  efficientZone: 1
+  projectileCount: 1
+  explosionRadius: 0
+  suppressed: 0

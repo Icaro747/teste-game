@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fa18c398c9a9d24b9a51fcc2375d9ac, type: 3}
+  m_Name: 'Contato (Contact)'
+  m_EditorClassIdentifier: Assembly-CSharp::DetonatorPartSO
+  partName: 'Contato (Contact)'
+  description: 'Listado como opção de detonador de Launcher; não foi encontrada descrição técnica autônoma nas páginas consultadas.'
+  statDelta:
+    damage: 0
+    range: 0
+    fireRate: 0
+    magazineSize: 0
+    reloadTime: 0
+    heatCapacity: 0
+    hipSpread: 0
+    adsSpread: 0
+    moveSpreadPenalty: 0
+    spreadPerShot: 0
+    spreadRecovery: 0
+    recoilStrength: 0
+    recoilControl: 0
+    recoilRecovery: 0
+    stability: 0
+    adsSpeed: 0
+  detonatorType: 0
+  fuseTime: 0
+  proximityRadius: 0

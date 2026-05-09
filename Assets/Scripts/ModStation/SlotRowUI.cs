@@ -6,206 +6,225 @@ using UnityEngine.UI;
 public class SlotRowUI : MonoBehaviour
 {
     public SlotIdentifier Slot { get; private set; }
+    public WeaponPartSO SelectedPart => GetSelectedPart();
+
     public event Action<SlotIdentifier, WeaponPartSO> OnSelectionChanged;
+    public event Action<SlotRowUI> OnFocused;
 
     private List<WeaponPartSO> _parts;
-    private Dropdown _dropdown;
+    private int _currentIndex; // -1 = Nenhum, 0..N-1 = indice em _parts
+    private Image _rowBackground;
+    private Image _partNameBackground;
+    private Text _slotLabelText;
+    private Text _partNameText;
+    private Button _prevBtn;
+    private Button _nextBtn;
+    private bool _focused;
 
     private static readonly Dictionary<SlotIdentifier, string> _slotNames = new Dictionary<SlotIdentifier, string>
     {
-        { SlotIdentifier.Stock,      "Coronha"       },
-        { SlotIdentifier.Sight,      "Mira"          },
-        { SlotIdentifier.Trigger,    "Gatilho"       },
-        { SlotIdentifier.Payload,    "Carga"         },
-        { SlotIdentifier.Magazine,   "Pente"         },
-        { SlotIdentifier.Barrel,     "Cano"          },
-        { SlotIdentifier.Dynamic,    "Dinâmico"      },
-        { SlotIdentifier.Cooling,    "Resfriamento"  },
-        { SlotIdentifier.Propulsion, "Propulsão"     },
-        { SlotIdentifier.Hull,       "Casco"         },
-        { SlotIdentifier.Detonator,  "Detonador"     },
-        { SlotIdentifier.Dispersion, "Dispersão"     },
+        { SlotIdentifier.Stock,      "Coronha"      },
+        { SlotIdentifier.Sight,      "Mira"         },
+        { SlotIdentifier.Trigger,    "Gatilho"      },
+        { SlotIdentifier.Payload,    "Carga"        },
+        { SlotIdentifier.Magazine,   "Pente"        },
+        { SlotIdentifier.Barrel,     "Cano"         },
+        { SlotIdentifier.Dynamic,    "Dinamico"     },
+        { SlotIdentifier.Cooling,    "Resfriamento" },
+        { SlotIdentifier.Propulsion, "Propulsao"    },
+        { SlotIdentifier.Hull,       "Casco"        },
+        { SlotIdentifier.Detonator,  "Detonador"    },
+        { SlotIdentifier.Dispersion, "Dispersao"    },
     };
 
     public void Initialize(SlotIdentifier slot, List<WeaponPartSO> availableParts, WeaponPartSO currentPart)
     {
         Slot = slot;
-        _parts = availableParts;
-        BuildUI(currentPart);
-    }
+        _parts = availableParts ?? new List<WeaponPartSO>();
 
-    public WeaponPartSO GetSelectedPart()
-    {
-        if (_dropdown == null) return null;
-        int idx = _dropdown.value - 1;
-        return (idx >= 0 && idx < _parts.Count) ? _parts[idx] : null;
-    }
-
-    private void BuildUI(WeaponPartSO currentPart)
-    {
-        var rt = GetComponent<RectTransform>();
-        rt.sizeDelta = new Vector2(0f, 30f);
-
-        var layout = gameObject.AddComponent<HorizontalLayoutGroup>();
-        layout.childForceExpandWidth = true;
-        layout.childForceExpandHeight = false;
-        layout.spacing = 8f;
-        layout.padding = new RectOffset(4, 4, 2, 2);
-
-        // Label
-        var labelGO = new GameObject("Label", typeof(RectTransform));
-        labelGO.transform.SetParent(transform, false);
-        var labelLE = labelGO.AddComponent<LayoutElement>();
-        labelLE.preferredWidth = 110f;
-        labelLE.flexibleWidth = 0f;
-        var labelText = labelGO.AddComponent<Text>();
-        labelText.text = _slotNames.TryGetValue(Slot, out var name) ? name : Slot.ToString();
-        labelText.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
-        labelText.fontSize = 13;
-        labelText.color = Color.white;
-        labelText.alignment = TextAnchor.MiddleLeft;
-
-        // Dropdown container
-        var ddGO = new GameObject("Dropdown", typeof(RectTransform));
-        ddGO.transform.SetParent(transform, false);
-        var ddLE = ddGO.AddComponent<LayoutElement>();
-        ddLE.flexibleWidth = 1f;
-        ddLE.preferredHeight = 26f;
-
-        var ddImage = ddGO.AddComponent<Image>();
-        ddImage.color = new Color(0.2f, 0.2f, 0.2f, 1f);
-
-        _dropdown = ddGO.AddComponent<Dropdown>();
-
-        // Template (required by Dropdown)
-        var templateGO = new GameObject("Template", typeof(RectTransform), typeof(ScrollRect), typeof(Image), typeof(Mask));
-        templateGO.transform.SetParent(ddGO.transform, false);
-        var templateRT = templateGO.GetComponent<RectTransform>();
-        templateRT.anchorMin = new Vector2(0f, 0f);
-        templateRT.anchorMax = new Vector2(1f, 0f);
-        templateRT.pivot     = new Vector2(0.5f, 1f);
-        templateRT.sizeDelta = new Vector2(0f, 150f);
-        templateGO.GetComponent<Image>().color = new Color(0.15f, 0.15f, 0.15f, 1f);
-        templateGO.SetActive(false);
-
-        var viewportGO = new GameObject("Viewport", typeof(RectTransform), typeof(Image), typeof(Mask));
-        viewportGO.transform.SetParent(templateGO.transform, false);
-        var vpRT = viewportGO.GetComponent<RectTransform>();
-        vpRT.anchorMin = Vector2.zero; vpRT.anchorMax = Vector2.one;
-        vpRT.sizeDelta = new Vector2(-18f, 0f); vpRT.offsetMin = Vector2.zero;
-        viewportGO.GetComponent<Mask>().showMaskGraphic = false;
-        viewportGO.GetComponent<Image>().color = new Color(1,1,1,0.01f);
-
-        var contentGO = new GameObject("Content", typeof(RectTransform));
-        contentGO.transform.SetParent(viewportGO.transform, false);
-        var contentRT = contentGO.GetComponent<RectTransform>();
-        contentRT.anchorMin = new Vector2(0f, 1f); contentRT.anchorMax = new Vector2(1f, 1f);
-        contentRT.pivot     = new Vector2(0.5f, 1f);
-        contentRT.sizeDelta = new Vector2(0f, 28f);
-        var contentVLG = contentGO.AddComponent<VerticalLayoutGroup>();
-        contentVLG.childControlHeight = true; contentVLG.childControlWidth = true;
-        var csf = contentGO.AddComponent<ContentSizeFitter>();
-        csf.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
-
-        var itemGO = new GameObject("Item", typeof(RectTransform), typeof(Toggle));
-        itemGO.transform.SetParent(contentGO.transform, false);
-        var itemRT = itemGO.GetComponent<RectTransform>();
-        itemRT.sizeDelta = new Vector2(0f, 28f);
-        var itemBg = new GameObject("Item Background", typeof(RectTransform), typeof(Image));
-        itemBg.transform.SetParent(itemGO.transform, false);
-        var itemBgRT = itemBg.GetComponent<RectTransform>();
-        itemBgRT.anchorMin = Vector2.zero; itemBgRT.anchorMax = Vector2.one; itemBgRT.sizeDelta = Vector2.zero;
-        itemBg.GetComponent<Image>().color = new Color(0.2f, 0.5f, 0.8f, 0.8f);
-        var itemCheck = new GameObject("Item Checkmark", typeof(RectTransform), typeof(Image));
-        itemCheck.transform.SetParent(itemGO.transform, false);
-        var itemLabelGO = new GameObject("Item Label", typeof(RectTransform), typeof(Text));
-        itemLabelGO.transform.SetParent(itemGO.transform, false);
-        var itemLabelRT = itemLabelGO.GetComponent<RectTransform>();
-        itemLabelRT.anchorMin = Vector2.zero; itemLabelRT.anchorMax = Vector2.one;
-        itemLabelRT.offsetMin = new Vector2(20f, 1f); itemLabelRT.offsetMax = new Vector2(-10f, -2f);
-        var itemLabel = itemLabelGO.GetComponent<Text>();
-        itemLabel.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
-        itemLabel.fontSize = 12;
-        itemLabel.color = Color.white;
-        itemLabel.alignment = TextAnchor.MiddleLeft;
-
-        var toggle = itemGO.GetComponent<Toggle>();
-        toggle.targetGraphic = itemBg.GetComponent<Image>();
-        toggle.graphic = itemCheck.GetComponent<Image>();
-
-        var scrollRect = templateGO.GetComponent<ScrollRect>();
-        scrollRect.content = contentRT;
-        scrollRect.viewport = vpRT;
-        scrollRect.horizontal = false;
-        scrollRect.movementType = ScrollRect.MovementType.Clamped;
-
-        var scrollbarGO = new GameObject("Scrollbar", typeof(RectTransform), typeof(Scrollbar), typeof(Image));
-        scrollbarGO.transform.SetParent(templateGO.transform, false);
-        var sbRT = scrollbarGO.GetComponent<RectTransform>();
-        sbRT.anchorMin = new Vector2(1f, 0f); sbRT.anchorMax = Vector2.one;
-        sbRT.offsetMin = new Vector2(-18f, 0f); sbRT.offsetMax = Vector2.zero;
-        var sbHandle = new GameObject("Handle", typeof(RectTransform), typeof(Image));
-        sbHandle.transform.SetParent(scrollbarGO.transform, false);
-        var sbHandleRT = sbHandle.GetComponent<RectTransform>();
-        sbHandleRT.sizeDelta = Vector2.zero;
-        var sb = scrollbarGO.GetComponent<Scrollbar>();
-        sb.handleRect = sbHandleRT;
-        sb.direction = Scrollbar.Direction.BottomToTop;
-        scrollRect.verticalScrollbar = sb;
-        scrollRect.verticalScrollbarVisibility = ScrollRect.ScrollbarVisibility.AutoHideAndExpandViewport;
-        scrollRect.verticalScrollbarSpacing = -3f;
-
-        // Caption text for the dropdown button
-        var captionGO = new GameObject("Label", typeof(RectTransform), typeof(Text));
-        captionGO.transform.SetParent(ddGO.transform, false);
-        var captionRT = captionGO.GetComponent<RectTransform>();
-        captionRT.anchorMin = Vector2.zero; captionRT.anchorMax = Vector2.one;
-        captionRT.offsetMin = new Vector2(10f, 2f); captionRT.offsetMax = new Vector2(-28f, -2f);
-        var captionText = captionGO.GetComponent<Text>();
-        captionText.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
-        captionText.fontSize = 12;
-        captionText.color = Color.white;
-        captionText.alignment = TextAnchor.MiddleLeft;
-
-        // Arrow
-        var arrowGO = new GameObject("Arrow", typeof(RectTransform), typeof(Text));
-        arrowGO.transform.SetParent(ddGO.transform, false);
-        var arrowRT = arrowGO.GetComponent<RectTransform>();
-        arrowRT.anchorMin = new Vector2(1f, 0f); arrowRT.anchorMax = Vector2.one;
-        arrowRT.offsetMin = new Vector2(-28f, 0f); arrowRT.offsetMax = Vector2.zero;
-        var arrowText = arrowGO.GetComponent<Text>();
-        arrowText.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
-        arrowText.text = "▼";
-        arrowText.fontSize = 11;
-        arrowText.color = Color.white;
-        arrowText.alignment = TextAnchor.MiddleCenter;
-
-        _dropdown.template = templateRT;
-        _dropdown.captionText = captionText;
-        _dropdown.itemText = itemLabel;
-        _dropdown.targetGraphic = ddImage;
-
-        // Populate options
-        var options = new List<Dropdown.OptionData> { new Dropdown.OptionData("— Nenhum —") };
-        foreach (var part in _parts)
-            options.Add(new Dropdown.OptionData(part != null ? part.name : "???"));
-        _dropdown.AddOptions(options);
-
-        // Pre-select current part
-        int selected = 0;
+        _currentIndex = -1;
         if (currentPart != null)
         {
             int idx = _parts.IndexOf(currentPart);
-            if (idx >= 0) selected = idx + 1;
+            if (idx >= 0) _currentIndex = idx;
         }
-        _dropdown.SetValueWithoutNotify(selected);
 
-        _dropdown.onValueChanged.AddListener(OnDropdownChanged);
+        BuildUI();
+        UpdateDisplay();
     }
 
-    private void OnDropdownChanged(int index)
+    public WeaponPartSO GetSelectedPart()
+        => (_currentIndex >= 0 && _currentIndex < _parts.Count) ? _parts[_currentIndex] : null;
+
+    public string GetSlotLabel()
+        => _slotNames.TryGetValue(Slot, out var name) ? name : Slot.ToString();
+
+    public void SetFocused(bool focused)
     {
-        WeaponPartSO part = (index > 0 && index - 1 < _parts.Count) ? _parts[index - 1] : null;
-        OnSelectionChanged?.Invoke(Slot, part);
+        _focused = focused;
+        RefreshColors();
+    }
+
+    private void BuildUI()
+    {
+        var rt = GetComponent<RectTransform>();
+        rt.sizeDelta = new Vector2(0f, 54f);
+
+        _rowBackground = gameObject.AddComponent<Image>();
+
+        var rowButton = gameObject.AddComponent<Button>();
+        rowButton.targetGraphic = _rowBackground;
+        rowButton.onClick.AddListener(() => OnFocused?.Invoke(this));
+        rowButton.colors = new ColorBlock
+        {
+            normalColor = Color.white,
+            highlightedColor = Color.white,
+            pressedColor = Color.white,
+            selectedColor = Color.white,
+            disabledColor = Color.white,
+            colorMultiplier = 1f,
+            fadeDuration = 0.08f,
+        };
+
+        var hlg = gameObject.AddComponent<HorizontalLayoutGroup>();
+        hlg.childForceExpandWidth = true;
+        hlg.childForceExpandHeight = false;
+        hlg.childAlignment = TextAnchor.MiddleCenter;
+        hlg.spacing = 8f;
+        hlg.padding = new RectOffset(8, 8, 6, 6);
+
+        var labelGO = new GameObject("Label", typeof(RectTransform));
+        labelGO.transform.SetParent(transform, false);
+        var labelLE = labelGO.AddComponent<LayoutElement>();
+        labelLE.preferredWidth = 118f;
+        labelLE.flexibleWidth = 0f;
+        _slotLabelText = labelGO.AddComponent<Text>();
+        _slotLabelText.text = GetSlotLabel();
+        _slotLabelText.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
+        _slotLabelText.fontSize = 16;
+        _slotLabelText.fontStyle = FontStyle.Bold;
+        _slotLabelText.color = Color.white;
+        _slotLabelText.alignment = TextAnchor.MiddleLeft;
+
+        _prevBtn = CreateArrowButton(transform, "<", 42f);
+        _prevBtn.onClick.AddListener(OnPrevClicked);
+
+        var nameGO = new GameObject("PartName", typeof(RectTransform));
+        nameGO.transform.SetParent(transform, false);
+        var nameLE = nameGO.AddComponent<LayoutElement>();
+        nameLE.flexibleWidth = 1f;
+        nameLE.preferredHeight = 42f;
+        _partNameBackground = nameGO.AddComponent<Image>();
+
+        var nameTextGO = new GameObject("Text", typeof(RectTransform));
+        nameTextGO.transform.SetParent(nameGO.transform, false);
+        var nameTextRT = nameTextGO.GetComponent<RectTransform>();
+        nameTextRT.anchorMin = Vector2.zero;
+        nameTextRT.anchorMax = Vector2.one;
+        nameTextRT.offsetMin = new Vector2(8f, 0f);
+        nameTextRT.offsetMax = new Vector2(-8f, 0f);
+        _partNameText = nameTextGO.AddComponent<Text>();
+        _partNameText.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
+        _partNameText.fontSize = 15;
+        _partNameText.color = Color.white;
+        _partNameText.alignment = TextAnchor.MiddleLeft;
+
+        _nextBtn = CreateArrowButton(transform, ">", 42f);
+        _nextBtn.onClick.AddListener(OnNextClicked);
+
+        RefreshColors();
+    }
+
+    private void OnPrevClicked()
+    {
+        if (_parts.Count == 0) return;
+        OnFocused?.Invoke(this);
+        _currentIndex--;
+        if (_currentIndex < -1) _currentIndex = _parts.Count - 1;
+        UpdateDisplay();
+        OnSelectionChanged?.Invoke(Slot, GetSelectedPart());
+    }
+
+    private void OnNextClicked()
+    {
+        if (_parts.Count == 0) return;
+        OnFocused?.Invoke(this);
+        _currentIndex++;
+        if (_currentIndex >= _parts.Count) _currentIndex = -1;
+        UpdateDisplay();
+        OnSelectionChanged?.Invoke(Slot, GetSelectedPart());
+    }
+
+    private void UpdateDisplay()
+    {
+        bool empty = _parts.Count == 0;
+        _prevBtn.interactable = !empty;
+        _nextBtn.interactable = !empty;
+        _partNameText.text = (empty || _currentIndex == -1) ? "Nenhum" : GetPartLabel(_parts[_currentIndex]);
+    }
+
+    private void RefreshColors()
+    {
+        if (_rowBackground != null)
+            _rowBackground.color = _focused ? new Color(0.16f, 0.18f, 0.26f, 1f) : new Color(0.10f, 0.10f, 0.12f, 1f);
+
+        if (_partNameBackground != null)
+            _partNameBackground.color = _focused ? new Color(0.21f, 0.22f, 0.31f, 1f) : new Color(0.15f, 0.15f, 0.18f, 1f);
+
+        if (_slotLabelText != null)
+            _slotLabelText.color = _focused ? new Color(0.78f, 0.78f, 1f, 1f) : Color.white;
+    }
+
+    private static string GetPartLabel(WeaponPartSO part)
+    {
+        if (part == null) return "???";
+        return !string.IsNullOrWhiteSpace(part.partName) ? part.partName : part.name;
+    }
+
+    private static Button CreateArrowButton(Transform parent, string symbol, float width)
+    {
+        var go = new GameObject("Btn_" + symbol, typeof(RectTransform));
+        go.transform.SetParent(parent, false);
+
+        var le = go.AddComponent<LayoutElement>();
+        le.preferredWidth = width;
+        le.preferredHeight = 42f;
+
+        var normal = new Color(0.18f, 0.18f, 0.22f, 1.00f);
+        var hover = new Color(0.30f, 0.30f, 0.38f, 1.00f);
+        var press = new Color(0.10f, 0.10f, 0.14f, 1.00f);
+        var disabled = new Color(0.12f, 0.12f, 0.14f, 0.50f);
+
+        var img = go.AddComponent<Image>();
+        img.color = normal;
+
+        var btn = go.AddComponent<Button>();
+        btn.targetGraphic = img;
+        btn.colors = new ColorBlock
+        {
+            normalColor = normal,
+            highlightedColor = hover,
+            pressedColor = press,
+            selectedColor = normal,
+            disabledColor = disabled,
+            colorMultiplier = 1f,
+            fadeDuration = 0.08f,
+        };
+
+        var textGO = new GameObject("Text", typeof(RectTransform));
+        textGO.transform.SetParent(go.transform, false);
+        var tRT = textGO.GetComponent<RectTransform>();
+        tRT.anchorMin = Vector2.zero;
+        tRT.anchorMax = Vector2.one;
+        tRT.sizeDelta = Vector2.zero;
+        var t = textGO.AddComponent<Text>();
+        t.text = symbol;
+        t.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
+        t.fontSize = 18;
+        t.fontStyle = FontStyle.Bold;
+        t.color = Color.white;
+        t.alignment = TextAnchor.MiddleCenter;
+
+        return btn;
     }
 }
